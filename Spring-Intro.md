@@ -10,5 +10,10 @@ Spring характеризуют как "lightweight" фреймворк, по�
 
 Spring Framework построен на основе концепций: **Inversion of Control (IoC)** либо **Dependency Injection (DI)** и **Aspect Oriented Programming (AOP)**.
 
-### IoC контайнер
+### IoC
 Spring Framework основан на принципе _инверсии управления_ (Inversion of Control). **IoC** также известен как _внедрение зависимостей_ (Dependency Injection).
+
+Для понимания, что такое IoC, DI и какие различия между ними приведу несколько статей на хабре:
+ [раз]( https://habr.com/ru/post/131993/), [два](https://habr.com/ru/post/321344/)
+
+Реализация **DI** в Spring основана на двух ключевых концепциях Java - компонентах JavaBean и интерфейсах.
