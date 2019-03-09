@@ -1,4 +1,4 @@
-## Welcome to the Spring Framework wiki!
+## Menu
 
 * [Spring Intro](https://github.com/Frechman/SpringFramework/wiki/Spring-Intro)
 * 
