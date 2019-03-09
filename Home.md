@@ -1,4 +1,4 @@
 ## Welcome to the SpringFramework wiki!
 
-* Spring Intro
+* [Spring Intro](https://github.com/Frechman/SpringFramework/wiki/Spring-Intro)
 * 
